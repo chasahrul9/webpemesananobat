@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | ApotikPrima</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="login-container">
+  <div class="login-card">
+
+    <div class="login-logo">
+      <span class="logo-apotik">Apotik</span>
+      <span class="logo-prima">Prima</span>
+    </div>
+
+    <h2>Login Sistem</h2>
+    <p class="subtitle">Silakan masuk untuk melanjutkan</p>
+
+    <form onsubmit="return loginUser()">
+      <div class="form-group">
+        <label>Username</label>
+        <input type="text" id="username" required>
+      </div>
+
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="password" required>
+      </div>
+
+      <div class="form-group">
+        <label>Login Sebagai</label>
+        <select id="role">
+          <option value="admin">Admin</option>
+          <option value="kasir">Kasir</option>
+          <option value="user">User</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn-login">Login</button>
+    </form>
+
+  </div>
+</div>
+
+<script src="login.js"></script>
+</body>
+</html>

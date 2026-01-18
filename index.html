@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <script>
+  if (localStorage.getItem("login") !== "true") {
+    window.location.href = "login.html";
+  }
+</script>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ApotikPrima</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- navbar -->
+<header class="navbar">
+  <div class="navbar-inner">
+
+    <!-- logo-->
+    <div class="logo">
+      <span class="logo-apotik">Apotik</span>
+      <span class="logo-prima">Prima</span>
+    </div>
+
+    <!-- menu -->
+    <nav class="nav-menu">
+      <a href="#produk" class="nav-link" id="menu-produk">Katalog Produk</a>
+      <a href="javascript:void(0)" class="nav-link" id="menu-kontak">Kontak Kami</a>
+    </nav>
+
+    <!--toogle--> 
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <section id="produk" class="container">
+
+  </div>
+</header>
+
+<!-- hero -->
+<section class="hero">
+  <div class="hero-text">
+    <h1>New Year, New Health</h1>
+    <p>Diskon hingga <strong>10%</strong></p>
+    <button class="btn-orange">Belanja Sekarang</button>
+  </div>
+</section>
+
+<!-- mobile -->
+<button class="btn-kategori" onclick="toggleKategori()">☰ Kategori</button>
+
+<!-- main -->
+<section class="container">
+
+  <!-- sidebar -->
+  <aside class="sidebar">
+    <h3>Kategori Obat</h3>
+    <button class="active" onclick="filterProduk('all', this)">Semua</button>
+    <button onclick="filterProduk('demam', this)">Demam</button>
+    <button onclick="filterProduk('batuk', this)">Batuk & Flu</button>
+    <button onclick="filterProduk('anak', this)">Anak & Bayi</button>
+    <button onclick="filterProduk('mata', this)">Mata</button>
+  </aside>
+
+  <!-- produk -->
+  <main class="product-grid">
+
+    <!-- DEMAM -->
+    <div class="card" data-kategori="demam"><h4>Paracetamol</h4><p class="price">Rp 10.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="demam"><h4>Paracetamol 500 mg</h4><p class="price">Rp 10.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="demam"><h4>Ibuprofen 200 mg</h4><p class="price">Rp 15.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="demam"><h4>Bodrex</h4><p class="price">Rp 8.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="demam"><h4>Panadol Extra</h4><p class="price">Rp 18.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="demam"><h4>Sanmol Tablet</h4><p class="price">Rp 12.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="demam"><h4>Sanmol Sirup Anak</h4><p class="price">Rp 20.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="demam"><h4>Tempra Sirup</h4><p class="price">Rp 28.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="demam"><h4>Proris Suspensi</h4><p class="price">Rp 26.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="demam"><h4>Antalgin</h4><p class="price">Rp 12.000</p><button>Beli</button></div>
+
+    <!-- BATUK & FLU -->
+    <div class="card" data-kategori="batuk"><h4>OBH Combi Batuk Berdahak</h4><p class="price">Rp 18.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="batuk"><h4>OBH Combi Batuk Flu</h4><p class="price">Rp 20.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="batuk"><h4>Woods Peppermint</h4><p class="price">Rp 22.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="batuk"><h4>Woods Expectorant</h4><p class="price">Rp 23.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="batuk"><h4>Vicks Formula 44</h4><p class="price">Rp 21.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="batuk"><h4>Actifed Sirup</h4><p class="price">Rp 27.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="batuk"><h4>Konidin Tablet</h4><p class="price">Rp 6.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="batuk"><h4>Decolgen Tablet</h4><p class="price">Rp 7.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="batuk"><h4>Mixagrip Flu & Batuk</h4><p class="price">Rp 8.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="batuk"><h4>Flucadex Tablet</h4><p class="price">Rp 9.000</p><button>Beli</button></div>
+
+
+    <!-- ANAK & BAYI -->
+  
+    <div class="card" data-kategori="anak"><h4>Sanmol Sirup Anak</h4><p class="price">Rp 20.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="anak"><h4>Tempra Sirup</h4><p class="price">Rp 28.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="anak"><h4>Proris Suspensi Anak</h4><p class="price">Rp 26.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="anak"><h4>Ibuprofen Sirup Anak</h4><p class="price">Rp 25.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="anak"><h4>OBH Combi Anak</h4><p class="price">Rp 18.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="anak"><h4>Triaminic Sirup</h4><p class="price">Rp 32.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="anak"><h4>Vicks Baby Balsam</h4><p class="price">Rp 38.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="anak"><h4>Curcuma Plus Sirup</h4><p class="price">Rp 24.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="anak"><h4>Scott’s Emulsion</h4><p class="price">Rp 45.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="anak"><h4>Appeton Lysine</h4><p class="price">Rp 58.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="anak"><h4>Minyak Telon Cap Lang</h4><p class="price">Rp 22.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="anak"><h4>Minyak Telon My Baby</h4><p class="price">Rp 20.000</p><button>Beli</button></div>
+
+
+    <!-- MATA -->
+    <div class="card" data-kategori="mata"><h4>Insto Reguler</h4><p class="price">Rp 15.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="mata"><h4>Insto Dry Eyes</h4><p class="price">Rp 18.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="mata"><h4>Insto Cool</h4><p class="price">Rp 17.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="mata"><h4>Rohto Cool</h4><p class="price">Rp 20.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="mata"><h4>Rohto Dryfresh</h4><p class="price">Rp 22.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="mata"><h4>Rohto V-Extra</h4><p class="price">Rp 25.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="mata"><h4>Cendo Xitrol</h4><p class="price">Rp 35.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="mata"><h4>Cendo Lyteers</h4><p class="price">Rp 30.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="mata"><h4>Cendo Cenfresh</h4><p class="price">Rp 28.000</p><button>Beli</button></div>
+    <div class="card" data-kategori="mata"><h4>Insto Moist</h4><p class="price">Rp 19.000</p><button>Beli</button></div>
+  </main>
+</section>
+
+<!--kontak-->>
+<div class="kontak-overlay" id="kontakOverlay"></div>
+
+<div class="kontak-sheet" id="kontakSheet">
+  <div class="sheet-header">
+    <span>Kontak Kami</span>
+    <button class="close-sheet" onclick="closeKontak()">✕</button>
+  </div>
+
+  <div class="sheet-content">
+    <a href="https://wa.me/6285861798211" target="_blank" class="kontak-item">
+      <span class="icon">🟢</span>
+      <div>
+        <strong>WhatsApp ApotikPrima</strong>
+        <p>Chat langsung dengan apoteker</p>
+      </div>
+    </a>
+
+    <div class="kontak-item">
+      <span class="icon">📞</span>
+      <div>
+        <strong>Telepon</strong>
+        <p>085861798211</p>
+      </div>
+    </div>
+
+    <div class="kontak-item">
+      <span class="icon">⏰</span>
+      <div>
+        <strong>Jam Operasional</strong>
+        <p>08.00 – 22.00 WIB</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
